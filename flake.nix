@@ -13,6 +13,7 @@
     packages = {
       x86_64-linux = {
         vivado = pkgs.callPackage ./pkgs/vivado.nix {};
+        installer = pkgs.callPackage ./pkgs/installer.nix {};
       };
     };
   };

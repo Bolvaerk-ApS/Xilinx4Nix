@@ -73,6 +73,7 @@
       in [
         ncurses'
         (ncurses'.override {unicodeSupport = false;})
+        ncurses6
         stdenv.cc.cc
         stdenv.cc.cc.lib
         zlib
